@@ -3,7 +3,7 @@ import logo from '../../assets/img/farmadev.png';
 function Home() {
     return (
         <>
-            <div className="w-screen flex justify-center">
+            <div className="w-full flex justify-center">
                 <div>
                     <div className="max-w-7xl flex flex-col items-center">
                         <h1>FarmaDev</h1>
